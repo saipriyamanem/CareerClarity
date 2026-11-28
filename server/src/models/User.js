@@ -1,0 +1,4 @@
+import mongoose from 'mongoose';
+const progressSchema=new mongoose.Schema({skill:String,status:{type:String,enum:['not_started','learning','completed'],default:'not_started'},updatedAt:{type:Date,default:Date.now}},{_id:false});
+const userSchema=new mongoose.Schema({name:{type:String,required:true,trim:true},email:{type:String,required:true,unique:true,lowercase:true,trim:true},passwordHash:{type:String,required:true},college:{type:String,default:''},year:{type:String,default:''},selectedCareer:{type:mongoose.Schema.Types.ObjectId,ref:'Career',default:null},skills:{type:Map,of:String,default:{}},readiness:{type:Number,default:0},xp:{type:Number,default:0},badges:{type:[String],default:[]},progress:{type:[progressSchema],default:[]}}, {timestamps:true});
+export default mongoose.model('User',userSchema);

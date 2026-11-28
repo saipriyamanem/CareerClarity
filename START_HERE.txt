@@ -1,0 +1,38 @@
+CAREER CLARITY - START HERE
+
+This version is intentionally easy to run.
+MongoDB is NOT required for the first run.
+The backend uses local JSON files by default.
+
+1) Open this folder in VS Code.
+
+2) Open Terminal 1:
+   cd server
+   npm install
+   npm run dev
+
+3) Open Terminal 2:
+   cd client
+   npm install
+   npm run dev
+
+4) Open the URL Vite shows, normally:
+   http://localhost:5173
+
+5) Register a new account and test the flow.
+
+Data is stored locally in:
+server/data/users.json
+server/data/careers.json
+server/data/resources.json
+
+OPTIONAL MONGODB LATER:
+If you later want MongoDB/Compass, the backend already supports it.
+Open server/.env and change:
+DB_MODE=json
+into:
+DB_MODE=mongo
+Then set MONGO_URI to your local MongoDB or Atlas connection string.
+Do not change this now if you just want to see the project.
+
+The first goal is simply to get the application running and visible.

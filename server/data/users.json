@@ -1,0 +1,74 @@
+[
+  {
+    "_id": "a4e64767-2add-4034-9510-f27f3b75ff1f",
+    "name": "Saipriya Manem",
+    "email": "saipriyamanem145@gmail.com",
+    "passwordHash": "$2a$12$xv4BlQ/TkbNd4pqTB/r8/eOJZ.s.fPKEcQKyFSjEfyype8OqMnGuG",
+    "college": "Manem",
+    "year": "",
+    "selectedCareer": "8dc30bd6-d019-4c26-9f03-ac0b4ebd3013",
+    "skills": {
+      "Excel": "learning",
+      "SQL": "learning",
+      "Statistics": "learning",
+      "Python": "learning",
+      "Pandas": "learning",
+      "Data Cleaning": "learning",
+      "Power BI": "not_familiar",
+      "Data Visualization": "not_familiar",
+      "Communication": "learning"
+    },
+    "readiness": 39,
+    "xp": 100,
+    "badges": [],
+    "progress": [
+      {
+        "skill": "Excel",
+        "status": "learning",
+        "updatedAt": "2026-11-28T10:09:16.180Z"
+      },
+      {
+        "skill": "SQL",
+        "status": "learning",
+        "updatedAt": "2026-11-28T10:09:16.180Z"
+      },
+      {
+        "skill": "Statistics",
+        "status": "learning",
+        "updatedAt": "2026-11-28T10:09:16.180Z"
+      },
+      {
+        "skill": "Python",
+        "status": "learning",
+        "updatedAt": "2026-11-28T10:09:16.180Z"
+      },
+      {
+        "skill": "Pandas",
+        "status": "learning",
+        "updatedAt": "2026-11-28T10:09:16.180Z"
+      },
+      {
+        "skill": "Data Cleaning",
+        "status": "learning",
+        "updatedAt": "2026-11-28T10:09:16.180Z"
+      },
+      {
+        "skill": "Power BI",
+        "status": "not_started",
+        "updatedAt": "2026-11-28T10:09:16.180Z"
+      },
+      {
+        "skill": "Data Visualization",
+        "status": "not_started",
+        "updatedAt": "2026-11-28T10:09:16.180Z"
+      },
+      {
+        "skill": "Communication",
+        "status": "learning",
+        "updatedAt": "2026-11-28T10:09:16.180Z"
+      }
+    ],
+    "createdAt": "2026-11-25T09:04:41.484Z",
+    "updatedAt": "2026-11-28T10:09:16.183Z"
+  }
+]

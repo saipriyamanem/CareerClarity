@@ -1,0 +1,1 @@
+export default function Footer(){return <footer className="footer"><div><div className="brand">Career<span>Clarity</span></div><p>Students don't lack information. They lack clarity.</p></div><div>Career & Placement Project · Full-stack prototype</div></footer>}

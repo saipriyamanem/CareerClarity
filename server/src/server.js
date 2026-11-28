@@ -1,0 +1,10 @@
+import 'dotenv/config';
+import express from 'express'; import cors from 'cors';
+import {connectDB} from './config/db.js'; import {initStore} from './config/store.js';
+import authRoutes from './routes/authRoutes.js'; import careerRoutes from './routes/careerRoutes.js'; import assessmentRoutes from './routes/assessmentRoutes.js'; import resourceRoutes from './routes/resourceRoutes.js';
+const app=express(); app.use(cors({origin:process.env.CLIENT_URL||'http://localhost:5173'})); app.use(express.json());
+app.get('/api/health',(req,res)=>res.json({ok:true,message:'CareerClarity API is running',database:process.env.DB_MODE||'json'}));
+app.use('/api/auth',authRoutes); app.use('/api/careers',careerRoutes); app.use('/api/assessment',assessmentRoutes); app.use('/api/resources',resourceRoutes);
+app.use((err,req,res,next)=>{console.error(err);res.status(500).json({message:'Server error'});});
+const port=process.env.PORT||5000;
+await initStore(); await connectDB(); app.listen(port,()=>console.log(`API running on http://localhost:${port}`));

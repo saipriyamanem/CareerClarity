@@ -1,0 +1,326 @@
+[
+  {
+    "skill": "HTML",
+    "free": {
+      "name": "MDN HTML",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTML"
+    },
+    "paid": {
+      "name": "freeCodeCamp Responsive Web Design",
+      "url": "https://www.freecodecamp.org/learn/2022/responsive-web-design/"
+    },
+    "_id": "98af0ce6-2419-4a21-a869-19bdd5236a92"
+  },
+  {
+    "skill": "CSS",
+    "free": {
+      "name": "MDN CSS",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS"
+    },
+    "paid": {
+      "name": "Udemy CSS course catalog",
+      "url": "https://www.udemy.com/courses/search/?q=css"
+    },
+    "_id": "cc2941a9-861b-4c9e-8955-47b1e18717cf"
+  },
+  {
+    "skill": "JavaScript",
+    "free": {
+      "name": "MDN JavaScript",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript"
+    },
+    "paid": {
+      "name": "Udemy JavaScript course catalog",
+      "url": "https://www.udemy.com/courses/search/?q=javascript"
+    },
+    "_id": "51b44237-b4e4-4144-b744-3654a018191c"
+  },
+  {
+    "skill": "React",
+    "free": {
+      "name": "React Documentation",
+      "url": "https://react.dev/"
+    },
+    "paid": {
+      "name": "Udemy React course catalog",
+      "url": "https://www.udemy.com/courses/search/?q=react"
+    },
+    "_id": "95ae0469-f31d-4faf-ae88-a0142a526fd9"
+  },
+  {
+    "skill": "Node.js",
+    "free": {
+      "name": "Node.js Documentation",
+      "url": "https://nodejs.org/docs/latest/api/"
+    },
+    "paid": {
+      "name": "Udemy Node.js course catalog",
+      "url": "https://www.udemy.com/courses/search/?q=node%20js"
+    },
+    "_id": "813b29cf-5a0b-4212-8588-6fe626ebd46a"
+  },
+  {
+    "skill": "Python",
+    "free": {
+      "name": "Python Tutorial",
+      "url": "https://docs.python.org/3/tutorial/"
+    },
+    "paid": {
+      "name": "Udemy Python course catalog",
+      "url": "https://www.udemy.com/courses/search/?q=python"
+    },
+    "_id": "1360c2ad-1a90-4600-b4d5-e62d671e25b4"
+  },
+  {
+    "skill": "SQL",
+    "free": {
+      "name": "SQLBolt",
+      "url": "https://sqlbolt.com/"
+    },
+    "paid": {
+      "name": "Udemy SQL course catalog",
+      "url": "https://www.udemy.com/courses/search/?q=sql"
+    },
+    "_id": "954e2bec-b335-42c5-9b0e-9f8136e57151"
+  },
+  {
+    "skill": "Git",
+    "free": {
+      "name": "Git Documentation",
+      "url": "https://git-scm.com/doc"
+    },
+    "paid": {
+      "name": "Udemy Git & GitHub course catalog",
+      "url": "https://www.udemy.com/courses/search/?q=git%20github"
+    },
+    "_id": "ca04de16-ab96-4f67-964c-8a4d182b0432"
+  },
+  {
+    "skill": "Data Structures & Algorithms",
+    "free": {
+      "name": "freeCodeCamp DSA",
+      "url": "https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures-v8/"
+    },
+    "paid": {
+      "name": "Udemy DSA course catalog",
+      "url": "https://www.udemy.com/courses/search/?q=data%20structures%20algorithms"
+    },
+    "_id": "75b15bfe-5881-43ea-8237-8947fd2c0acb"
+  },
+  {
+    "skill": "Machine Learning",
+    "free": {
+      "name": "Google ML Crash Course",
+      "url": "https://developers.google.com/machine-learning/crash-course"
+    },
+    "paid": {
+      "name": "Coursera ML catalog",
+      "url": "https://www.coursera.org/search?query=machine%20learning"
+    },
+    "_id": "50bd7f7f-fe08-4a1f-a2ad-a2edff1c445d"
+  },
+  {
+    "skill": "Statistics",
+    "free": {
+      "name": "Khan Academy Statistics",
+      "url": "https://www.khanacademy.org/math/statistics-probability"
+    },
+    "paid": {
+      "name": "Coursera Statistics catalog",
+      "url": "https://www.coursera.org/search?query=statistics"
+    },
+    "_id": "c515d1a2-8d12-4b85-9e9b-82083d886528"
+  },
+  {
+    "skill": "Docker",
+    "free": {
+      "name": "Docker Get Started",
+      "url": "https://docs.docker.com/get-started/"
+    },
+    "paid": {
+      "name": "Udemy Docker course catalog",
+      "url": "https://www.udemy.com/courses/search/?q=docker"
+    },
+    "_id": "38257809-00ee-41c5-85fd-f5332b324bb3"
+  },
+  {
+    "skill": "Kubernetes",
+    "free": {
+      "name": "Kubernetes Basics",
+      "url": "https://kubernetes.io/docs/tutorials/kubernetes-basics/"
+    },
+    "paid": {
+      "name": "Udemy Kubernetes course catalog",
+      "url": "https://www.udemy.com/courses/search/?q=kubernetes"
+    },
+    "_id": "c36d92fa-4c85-45a0-b85c-0c51f330a0b7"
+  },
+  {
+    "skill": "AWS",
+    "free": {
+      "name": "AWS Skill Builder",
+      "url": "https://skillbuilder.aws/"
+    },
+    "paid": {
+      "name": "Udemy AWS course catalog",
+      "url": "https://www.udemy.com/courses/search/?q=aws"
+    },
+    "_id": "fc2c4d19-b729-4f10-a5bc-1d9962c254d6"
+  },
+  {
+    "skill": "Networking",
+    "free": {
+      "name": "Cisco Networking Academy",
+      "url": "https://www.netacad.com/"
+    },
+    "paid": {
+      "name": "Coursera networking catalog",
+      "url": "https://www.coursera.org/search?query=computer%20networking"
+    },
+    "_id": "3f7f83cd-4dbd-4b68-83f8-c5df08488343"
+  },
+  {
+    "skill": "Figma",
+    "free": {
+      "name": "Figma Learn",
+      "url": "https://help.figma.com/hc/en-us/categories/360002051613"
+    },
+    "paid": {
+      "name": "Udemy Figma course catalog",
+      "url": "https://www.udemy.com/courses/search/?q=figma"
+    },
+    "_id": "1b2518ec-fa38-4134-9cf6-958eb1d242bd"
+  },
+  {
+    "skill": "SEO",
+    "free": {
+      "name": "Google Search Central",
+      "url": "https://developers.google.com/search/docs"
+    },
+    "paid": {
+      "name": "Coursera SEO catalog",
+      "url": "https://www.coursera.org/search?query=SEO"
+    },
+    "_id": "d9354695-368f-45dd-a368-3f2bd8ee32a5"
+  },
+  {
+    "skill": "Generative AI",
+    "free": {
+      "name": "Google Generative AI learning",
+      "url": "https://www.cloudskillsboost.google/paths/118"
+    },
+    "paid": {
+      "name": "Coursera Generative AI catalog",
+      "url": "https://www.coursera.org/search?query=generative%20ai"
+    },
+    "_id": "0decc48a-e07e-4c27-a936-427a1822ef5d"
+  },
+  {
+    "skill": "Prompt Engineering",
+    "free": {
+      "name": "OpenAI prompting guide",
+      "url": "https://platform.openai.com/docs/guides/prompt-engineering"
+    },
+    "paid": {
+      "name": "Coursera prompt engineering catalog",
+      "url": "https://www.coursera.org/search?query=prompt%20engineering"
+    },
+    "_id": "75598ff5-5f4f-44c1-8b55-2b194f58a9f7"
+  },
+  {
+    "skill": "Excel",
+    "free": {
+      "name": "Microsoft Excel Help & Learning",
+      "url": "https://support.microsoft.com/excel"
+    },
+    "paid": {
+      "name": "Coursera Excel courses",
+      "url": "https://www.coursera.org/courses?query=microsoft%20excel"
+    },
+    "_id": "e6a1a005-713a-44d4-8cb3-16f65c0410b2"
+  },
+  {
+    "skill": "Power BI",
+    "free": {
+      "name": "Microsoft Learn – Power BI",
+      "url": "https://learn.microsoft.com/en-us/training/powerplatform/power-bi/"
+    },
+    "paid": {
+      "name": "Microsoft Power BI Data Analyst Professional Certificate",
+      "url": "https://www.coursera.org/professional-certificates/microsoft-power-bi-data-analyst"
+    },
+    "_id": "07da1530-ca71-4aaf-bbba-a178b8e3ed44"
+  },
+  {
+    "skill": "Tableau",
+    "free": {
+      "name": "Tableau Free Training Videos",
+      "url": "https://www.tableau.com/learn/training"
+    },
+    "paid": {
+      "name": "Coursera Tableau courses",
+      "url": "https://www.coursera.org/courses?query=tableau"
+    },
+    "_id": "a44f3da7-0120-4099-b194-e8734aaa551b"
+  },
+  {
+    "skill": "Pandas",
+    "free": {
+      "name": "Kaggle – Pandas",
+      "url": "https://www.kaggle.com/learn/pandas"
+    },
+    "paid": {
+      "name": "Coursera Pandas courses",
+      "url": "https://www.coursera.org/courses?query=pandas"
+    },
+    "_id": "8e5b4990-f66d-44c9-8b65-08ca18a9185a"
+  },
+  {
+    "skill": "Data Cleaning",
+    "free": {
+      "name": "Kaggle – Data Cleaning",
+      "url": "https://www.kaggle.com/learn/data-cleaning"
+    },
+    "paid": {
+      "name": "Coursera Data Cleaning courses",
+      "url": "https://www.coursera.org/courses?query=data%20cleaning"
+    },
+    "_id": "0a50f582-9f08-49c4-9360-aa9b62b5e15a"
+  },
+  {
+    "skill": "Data Visualization",
+    "free": {
+      "name": "Kaggle – Data Visualization",
+      "url": "https://www.kaggle.com/learn/data-visualization"
+    },
+    "paid": {
+      "name": "Coursera Data Visualization courses",
+      "url": "https://www.coursera.org/courses?query=data%20visualization"
+    },
+    "_id": "4a4eef22-faa1-4b05-8ffd-20cffe5a0448"
+  },
+  {
+    "skill": "Data Modeling",
+    "free": {
+      "name": "Microsoft Learn – Data modeling",
+      "url": "https://learn.microsoft.com/en-us/power-bi/transform-model/desktop-relationships-understand"
+    },
+    "paid": {
+      "name": "Coursera Data Modeling courses",
+      "url": "https://www.coursera.org/courses?query=data%20modeling"
+    },
+    "_id": "4c4fe4ac-7a06-4cfb-9a51-873a376ab0f7"
+  },
+  {
+    "skill": "Data Analytics",
+    "free": {
+      "name": "Google Data Analytics Certificate overview",
+      "url": "https://grow.google/certificates/data-analytics/"
+    },
+    "paid": {
+      "name": "Google Data Analytics Professional Certificate",
+      "url": "https://www.coursera.org/professional-certificates/google-data-analytics"
+    },
+    "_id": "621561b7-934b-4b86-8421-a35e1e61d496"
+  }
+]
